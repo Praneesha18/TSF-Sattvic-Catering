@@ -1,0 +1,14 @@
+{
+  "name": "TSF Sattvic Catering",
+  "short_name": "TSF",
+  "icons": [
+    {
+      "src": "/images/favicon-64.png",
+      "sizes": "64x64",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#F07C00",
+  "background_color": "#FFF8E7",
+  "display": "standalone"
+}

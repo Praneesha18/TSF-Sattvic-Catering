@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="80" viewBox="0 0 320 80" role="img" aria-labelledby="title desc">
+  <title id="title">TSF Sattvic Catering</title>
+  <desc id="desc">Logo for TSF with lotus icon</desc>
+  <rect x="0" y="0" width="320" height="80" fill="#FFF8E7"/>
+  <g transform="translate(20,15)">
+    <g fill="#F07C00" transform="translate(0,4)">
+      <path d="M20 30 C10 20, 10 10, 20 8 C22 4, 28 4, 30 8 C40 10, 40 20, 30 30 Z" opacity="0.85"/>
+      <path d="M20 30 C15 25, 15 20, 20 18 C22 17, 28 17, 30 18 C35 20, 35 25, 30 30 Z" opacity="0.95"/>
+    </g>
+    <text x="60" y="40" style="font:700 44px 'Segoe UI', Arial, sans-serif; fill:#7A1E1E; letter-spacing:2px;">TSF</text>
+  </g>
+</svg>
